@@ -1,0 +1,8 @@
+{
+  "name": "LUNARIS",
+  "description": "Planetary boulder hazard mapping, hidden-rock risk inference, and lunar rover traversal planning platform by Kepler Collective.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
